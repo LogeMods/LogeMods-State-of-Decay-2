@@ -2,7 +2,7 @@
 
 Free, independent quality-of-life and community gameplay mods for State of Decay 2 on PC. This is the public project hub for documentation, feedback and reviewed original source.
 
-**Downloads:** [Nexus Mods – LogeMods](https://www.nexusmods.com/profile/DeathDeax/mods)
+**Downloads:** [Nexus Mods – LogeMods](https://www.nexusmods.com/profile/LogeMods/mods)
 
 **Current status:** The new local-builder packages are awaiting manual Nexus file review. There are no alternative installers or downloadable builds here. Please follow the status on each Nexus page; experimental features are not guaranteed to work in every save or mode.
 

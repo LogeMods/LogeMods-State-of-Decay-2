@@ -10,22 +10,22 @@ Free, independent quality-of-life and community gameplay mods for State of Decay
 
 | Mod | Nexus |
 |---|---|
-| Heartland Supply Runs | [Nexus page](https://www.nexusmods.com/stateofdecay2/mods/1952) |
-| Campaign Supply Runs | [Nexus page](https://www.nexusmods.com/stateofdecay2/mods/1953) |
-| Radio Support | [Nexus page](https://www.nexusmods.com/stateofdecay2/mods/1954) |
-| Community Life | [Nexus page](https://www.nexusmods.com/stateofdecay2/mods/1955) |
-| Coffee and Kitchen Work | [Nexus page](https://www.nexusmods.com/stateofdecay2/mods/1956) |
-| Night Light | [Nexus page](https://www.nexusmods.com/stateofdecay2/mods/1957) |
-| Persistent Neighbors and Larger Groups | [Nexus page](https://www.nexusmods.com/stateofdecay2/mods/1958) |
-| Neighbor Relocation Requests | [Nexus page](https://www.nexusmods.com/stateofdecay2/mods/1959) |
-| Balanced Trait Rolls | [Nexus page](https://www.nexusmods.com/stateofdecay2/mods/1960) |
-| Core Specialization Options | [Nexus page](https://www.nexusmods.com/stateofdecay2/mods/1961) |
-| Heartland and Red Talon Specializations | [Nexus page](https://www.nexusmods.com/stateofdecay2/mods/1962) |
-| Backpack Capacity | [Nexus page](https://www.nexusmods.com/stateofdecay2/mods/1963) |
-| Vehicle Cargo Capacity | [Nexus page](https://www.nexusmods.com/stateofdecay2/mods/1964) |
-| Faster Searching | [Nexus page](https://www.nexusmods.com/stateofdecay2/mods/1965) |
-| Backpack XL10 Experimental | [Nexus page](https://www.nexusmods.com/stateofdecay2/mods/1966) |
-| StackBoost – Double Item Stacks | [Nexus page](https://www.nexusmods.com/stateofdecay2/mods/1967) |
+| [Heartland Supply Runs](mods/heartland/README.md) | [Nexus page](https://www.nexusmods.com/stateofdecay2/mods/1952) |
+| [Campaign Supply Runs](mods/campaign/README.md) | [Nexus page](https://www.nexusmods.com/stateofdecay2/mods/1953) |
+| [Radio Support](mods/radio/README.md) | [Nexus page](https://www.nexusmods.com/stateofdecay2/mods/1954) |
+| [Community Life](mods/community-life/README.md) | [Nexus page](https://www.nexusmods.com/stateofdecay2/mods/1955) |
+| [Coffee and Kitchen Work](mods/coffee-work/README.md) | [Nexus page](https://www.nexusmods.com/stateofdecay2/mods/1956) |
+| [Night Light](mods/night-light/README.md) | [Nexus page](https://www.nexusmods.com/stateofdecay2/mods/1957) |
+| [Persistent Neighbors and Larger Groups](mods/neighbor-groups/README.md) | [Nexus page](https://www.nexusmods.com/stateofdecay2/mods/1958) |
+| [Neighbor Relocation Requests](mods/enclave-relocation/README.md) | [Nexus page](https://www.nexusmods.com/stateofdecay2/mods/1959) |
+| [Balanced Trait Rolls](mods/balanced-traits/README.md) | [Nexus page](https://www.nexusmods.com/stateofdecay2/mods/1960) |
+| [Core Specialization Options](mods/core-specializations/README.md) | [Nexus page](https://www.nexusmods.com/stateofdecay2/mods/1961) |
+| [Heartland and Red Talon Specializations](mods/expanded-specializations/README.md) | [Nexus page](https://www.nexusmods.com/stateofdecay2/mods/1962) |
+| [Backpack Capacity](mods/backpack/README.md) | [Nexus page](https://www.nexusmods.com/stateofdecay2/mods/1963) |
+| [Vehicle Cargo Capacity](mods/cargo/README.md) | [Nexus page](https://www.nexusmods.com/stateofdecay2/mods/1964) |
+| [Faster Searching](mods/search/README.md) | [Nexus page](https://www.nexusmods.com/stateofdecay2/mods/1965) |
+| [Backpack XL10 Experimental](mods/backpack-xl/README.md) | [Nexus page](https://www.nexusmods.com/stateofdecay2/mods/1966) |
+| [StackBoost – Double Item Stacks](mods/stackboost/README.md) | [Nexus page](https://www.nexusmods.com/stateofdecay2/mods/1967) |
 
 ## Source review
 

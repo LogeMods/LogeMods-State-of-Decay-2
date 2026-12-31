@@ -27,6 +27,10 @@ Free, independent quality-of-life and community gameplay mods for State of Decay
 | Backpack XL10 Experimental | [Nexus page](https://www.nexusmods.com/stateofdecay2/mods/1966) |
 | StackBoost – Double Item Stacks | [Nexus page](https://www.nexusmods.com/stateofdecay2/mods/1967) |
 
+## Source review
+
+The [shared C# builder source](source-review/LogeModsBuilder.cs) matches the builder used by 15 of the current local-builder packages. It is published for inspection only; no launchers, game assets, patch definitions, executables or release archives are included. The Nexus file review remains pending.
+
 ## Feedback & compatibility
 
 Use Issues to report a problem. Include the mod name/version, game version, campaign or Heartland, mod-manager version and reproduction steps. Please do not post personally identifying information, credentials, or game files.

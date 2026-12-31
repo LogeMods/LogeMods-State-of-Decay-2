@@ -12,7 +12,7 @@ Doubles supported item stack limits, without claiming infinite capacity or autom
 
 Local package integrity was checked; stack behavior across transfers and saves remains to be verified.
 
-The downloadable builder package is awaiting manual Nexus file review. This page provides documentation only, not a way to bypass that review. The separate [shared C# source](../../source-review/LogeModsBuilder.cs) is available for inspection; it is not a complete installer. No game assets or release archives are included here.
+The downloadable builder package is awaiting manual Nexus file review. This page provides documentation only, not a way to bypass that review. StackBoost uses a separate builder; its file review is still pending. No game assets or release archives are included here.
 
 ## Feedback
 

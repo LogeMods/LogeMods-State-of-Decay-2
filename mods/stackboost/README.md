@@ -1,6 +1,6 @@
 # StackBoost – Double Item Stacks
 
-**Version under review:** 0.1.0  
+**Current Nexus PAK version:** 0.1.1  
 **Game:** State of Decay 2 (PC, single-player)  
 **Official listing:** [Nexus Mods](https://www.nexusmods.com/stateofdecay2/mods/1967)
 
@@ -12,10 +12,18 @@ Doubles supported item stack limits, without claiming infinite capacity or autom
 
 Local package integrity was checked; stack behavior across transfers and saves remains to be verified.
 
-The downloadable builder package is awaiting manual Nexus file review. This page provides documentation only, not a way to bypass that review. StackBoost uses a separate builder; its file review is still pending. No game assets or release archives are included here.
+The earlier local test builder has been replaced on Nexus with a ZIP containing a single ready-to-install `.pak`. No executable, starter, builder or extra software is needed. This is a packaging-only update; gameplay is unchanged. Individual files may still be undergoing normal Nexus scanning. GitHub provides documentation and historical source review, not alternative downloads of files awaiting review.
+
+## Installation
+
+1. Open the official Nexus listing’s Files tab.
+2. Install the ZIP directly with Vortex, or extract the single `.pak` to the game’s mod Paks folder.
+3. Disable the previous version and back up your saves first.
+
+**Deutsch:** ZIP direkt mit Vortex installieren oder die einzelne PAK in den Mod-Paks-Ordner entpacken. Keine EXE, kein Starter und kein Builder erforderlich. Alte Version deaktivieren und Spielstände sichern.
 
 ## Feedback
 
-[Open a GitHub issue](https://github.com/Deax-MJ/LogeMods-State-of-Decay-2/issues) with the mod name, version, mode and steps to reproduce. Do not post personal data, credentials or copyrighted game files. Back up your save before testing any future release.
+[Open a GitHub issue](https://github.com/LogeMods/LogeMods-State-of-Decay-2/issues) with the mod name, version, mode and steps to reproduce. Do not post personal data, credentials or copyrighted game files. Back up your save before testing any future release.
 
 All downloads, updates and help remain free. [Optional support](https://ko-fi.com/logemods).

@@ -4,7 +4,11 @@ Free, independent quality-of-life and community gameplay mods for State of Decay
 
 **Downloads:** [Nexus Mods – LogeMods](https://www.nexusmods.com/profile/LogeMods/mods)
 
-**Current status:** The new local-builder packages are awaiting manual Nexus file review. There are no alternative installers or downloadable builds here. Please follow the status on each Nexus page; experimental features are not guaranteed to work in every save or mode.
+**Current status:** All 16 Nexus listings now provide ready-to-install PAK-only ZIPs. Campaign Supply Runs and Radio Support each have eight language choices. Nexus file scanning may still be pending for individual files. Experimental features are not guaranteed to work in every save or mode.
+
+## Installation
+
+Download the ZIP from the official Nexus Files tab and install it directly with Vortex, or extract the single `.pak` into the game’s mod Paks folder. Disable the previous version first and back up your saves. For Campaign Supply Runs and Radio Support, choose only one language per mod. No executable, starter, builder or extra software is needed.
 
 ## Mod catalogue
 
@@ -29,7 +33,7 @@ Free, independent quality-of-life and community gameplay mods for State of Decay
 
 ## Source review
 
-The [shared C# builder source](source-review/LogeModsBuilder.cs) matches the builder used by 15 of the current local-builder packages. It is published for inspection only; no launchers, game assets, patch definitions, executables or release archives are included. The Nexus file review remains pending.
+The [shared C# builder source](source-review/LogeModsBuilder.cs) is retained for historical source review of earlier test builds. It is not needed for installation. This repository does not provide alternative downloads of files awaiting Nexus review.
 
 ## Feedback & compatibility
 
@@ -41,7 +45,7 @@ Use Issues to report a problem. Include the mod name/version, game version, camp
 
 ## Deutsch
 
-Dies ist die öffentliche Übersicht für unsere kostenlosen Mods, Dokumentation und Fehlermeldungen. Die aktuellen Downloadpakete warten auf die manuelle Nexus-Prüfung. Es gibt hier keine alternativen Installationspakete.
+Dies ist die öffentliche Übersicht für unsere kostenlosen Mods, Dokumentation und Fehlermeldungen. Alle 16 Nexus-Mods sind auf fertige PAK-ZIPs umgestellt. ZIP direkt mit Vortex installieren oder die einzelne PAK in den Mod-Paks-Ordner entpacken. Keine EXE, kein Starter und kein Builder erforderlich. Alte Version vorher deaktivieren und Spielstände sichern. Bei Campaign Supply Runs und Radio Support jeweils nur eine Sprache auswählen. Einzelne Dateien können noch auf die Nexus-Prüfung warten.
 
 ## Rights
 

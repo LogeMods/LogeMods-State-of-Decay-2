@@ -4,7 +4,7 @@ Free, independent quality-of-life and community gameplay mods for State of Decay
 
 **Downloads:** [Nexus Mods – LogeMods](https://www.nexusmods.com/profile/LogeMods/mods)
 
-**Current status:** All 17 Nexus listings now provide ready-to-install PAK-only ZIPs. Campaign Supply Runs and Radio Support each have eight language choices. Nexus file scanning may still be pending for individual files. Experimental features are not guaranteed to work in every save or mode.
+**Current status:** All 19 Nexus listings now provide ready-to-install PAK-only ZIPs. Campaign Supply Runs and Radio Support each have eight language choices. Nexus file scanning may still be pending for individual files. Experimental features are not guaranteed to work in every save or mode.
 
 ## Installation
 
@@ -31,6 +31,12 @@ Download the ZIP from the official Nexus Files tab and install it directly with 
 | [Backpack XL10 Experimental](mods/backpack-xl/README.md) | [Nexus page](https://www.nexusmods.com/stateofdecay2/mods/1966) |
 | [StackBoost – Double Item Stacks](mods/stackboost/README.md) | [Nexus page](https://www.nexusmods.com/stateofdecay2/mods/1967) |
 | [Follower Earlier Healing (75 HP Beta)](FOLLOWER_HEALING_BETA.md) | [Nexus page](https://www.nexusmods.com/stateofdecay2/mods/1969) |
+| Companion AI Overhaul (0.0.2 WIP Beta) | [Nexus page](https://www.nexusmods.com/stateofdecay2/mods/1970) |
+| Ambient Spawn Buffer (0.0.1 WIP Beta) | [Nexus page](https://www.nexusmods.com/stateofdecay2/mods/1971) |
+
+## Community testing — work in progress
+
+Companion AI Overhaul adjusts earlier bandaging at 75 HP, movement retries and leader rescue checks; do not combine it with Follower Earlier Healing or Companion AI Plus. Ambient Spawn Buffer raises minimum ambient spawn distances without changing forced mission spawns. Both were launched individually in a disposable Campaign, but combat, navigation, spawn distances, Heartland and co-op are not verified. Back up saves and report observations via Nexus Posts/Bugs or GitHub Issues. Files become available when Nexus completes its review.
 
 ## Source review
 
@@ -46,8 +52,9 @@ Use Issues to report a problem. Include the mod name/version, game version, camp
 
 ## Deutsch
 
-Dies ist die öffentliche Übersicht für unsere kostenlosen Mods, Dokumentation und Fehlermeldungen. Alle 17 Nexus-Mods sind auf fertige PAK-ZIPs umgestellt. ZIP direkt mit Vortex installieren oder die einzelne PAK in den Mod-Paks-Ordner entpacken. Keine EXE, kein Starter und kein Builder erforderlich. Alte Version vorher deaktivieren und Spielstände sichern. Bei Campaign Supply Runs und Radio Support jeweils nur eine Sprache auswählen. Einzelne Dateien können noch auf die Nexus-Prüfung warten.
+Dies ist die öffentliche Übersicht für unsere kostenlosen Mods, Dokumentation und Fehlermeldungen. Alle 19 Nexus-Mods sind auf fertige PAK-ZIPs umgestellt. ZIP direkt mit Vortex installieren oder die einzelne PAK in den Mod-Paks-Ordner entpacken. Keine EXE, kein Starter und kein Builder erforderlich. Alte Version vorher deaktivieren und Spielstände sichern. Bei Campaign Supply Runs und Radio Support jeweils nur eine Sprache auswählen. Einzelne Dateien können noch auf die Nexus-Prüfung warten.
 
 ## Rights
 
 Unofficial fan-made modifications. State of Decay 2 belongs to its respective rights holders. No game assets or third-party mod files are distributed in this repository.
+

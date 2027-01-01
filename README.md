@@ -4,7 +4,7 @@ Free, independent quality-of-life and community gameplay mods for State of Decay
 
 **Downloads:** [Nexus Mods – LogeMods](https://www.nexusmods.com/profile/LogeMods/mods)
 
-**Current status:** All 16 Nexus listings now provide ready-to-install PAK-only ZIPs. Campaign Supply Runs and Radio Support each have eight language choices. Nexus file scanning may still be pending for individual files. Experimental features are not guaranteed to work in every save or mode.
+**Current status:** All 17 Nexus listings now provide ready-to-install PAK-only ZIPs. Campaign Supply Runs and Radio Support each have eight language choices. Nexus file scanning may still be pending for individual files. Experimental features are not guaranteed to work in every save or mode.
 
 ## Installation
 
@@ -30,6 +30,7 @@ Download the ZIP from the official Nexus Files tab and install it directly with 
 | [Faster Searching](mods/search/README.md) | [Nexus page](https://www.nexusmods.com/stateofdecay2/mods/1965) |
 | [Backpack XL10 Experimental](mods/backpack-xl/README.md) | [Nexus page](https://www.nexusmods.com/stateofdecay2/mods/1966) |
 | [StackBoost – Double Item Stacks](mods/stackboost/README.md) | [Nexus page](https://www.nexusmods.com/stateofdecay2/mods/1967) |
+| [Follower Earlier Healing (75 HP Beta)](FOLLOWER_HEALING_BETA.md) | [Nexus page](https://www.nexusmods.com/stateofdecay2/mods/1969) |
 
 ## Source review
 
@@ -45,7 +46,7 @@ Use Issues to report a problem. Include the mod name/version, game version, camp
 
 ## Deutsch
 
-Dies ist die öffentliche Übersicht für unsere kostenlosen Mods, Dokumentation und Fehlermeldungen. Alle 16 Nexus-Mods sind auf fertige PAK-ZIPs umgestellt. ZIP direkt mit Vortex installieren oder die einzelne PAK in den Mod-Paks-Ordner entpacken. Keine EXE, kein Starter und kein Builder erforderlich. Alte Version vorher deaktivieren und Spielstände sichern. Bei Campaign Supply Runs und Radio Support jeweils nur eine Sprache auswählen. Einzelne Dateien können noch auf die Nexus-Prüfung warten.
+Dies ist die öffentliche Übersicht für unsere kostenlosen Mods, Dokumentation und Fehlermeldungen. Alle 17 Nexus-Mods sind auf fertige PAK-ZIPs umgestellt. ZIP direkt mit Vortex installieren oder die einzelne PAK in den Mod-Paks-Ordner entpacken. Keine EXE, kein Starter und kein Builder erforderlich. Alte Version vorher deaktivieren und Spielstände sichern. Bei Campaign Supply Runs und Radio Support jeweils nur eine Sprache auswählen. Einzelne Dateien können noch auf die Nexus-Prüfung warten.
 
 ## Rights
 

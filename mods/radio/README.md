@@ -2,7 +2,22 @@
 
 ## Direct download / Direktdownload
 
-**GitHub:** [EN](https://github.com/LogeMods/LogeMods-State-of-Decay-2/releases/download/pak-2027-01-01/LogeMods_radio_PAK_0.3.5_en.zip) · [DE](https://github.com/LogeMods/LogeMods-State-of-Decay-2/releases/download/pak-2027-01-01/LogeMods_radio_PAK_0.3.5_de.zip) · [FR](https://github.com/LogeMods/LogeMods-State-of-Decay-2/releases/download/pak-2027-01-01/LogeMods_radio_PAK_0.3.5_fr.zip) · [IT](https://github.com/LogeMods/LogeMods-State-of-Decay-2/releases/download/pak-2027-01-01/LogeMods_radio_PAK_0.3.5_it.zip) · [ES-LATAM](https://github.com/LogeMods/LogeMods-State-of-Decay-2/releases/download/pak-2027-01-01/LogeMods_radio_PAK_0.3.5_es_419.zip) · [PT-BR](https://github.com/LogeMods/LogeMods-State-of-Decay-2/releases/download/pak-2027-01-01/LogeMods_radio_PAK_0.3.5_pt_br.zip) · [RU](https://github.com/LogeMods/LogeMods-State-of-Decay-2/releases/download/pak-2027-01-01/LogeMods_radio_PAK_0.3.5_ru.zip) · [ZH-CN](https://github.com/LogeMods/LogeMods-State-of-Decay-2/releases/download/pak-2027-01-01/LogeMods_radio_PAK_0.3.5_zh_cn.zip) — download the individual ZIP, no Nexus account required. Choose only one language. Alternatively use [Nexus Mods](https://www.nexusmods.com/stateofdecay2/mods/1954?tab=files). Extract the single PAK to `%LOCALAPPDATA%\StateOfDecay2\Saved\Paks`, or install the ZIP with Vortex. Back up saves first.
+### Choose your language
+
+Install **only one** ZIP for your game language.
+
+| Language | GitHub download |
+|---|---|
+| English (EN) | [Download ZIP](https://github.com/LogeMods/LogeMods-State-of-Decay-2/releases/download/pak-2027-01-01/LogeMods_radio_PAK_0.3.5_en.zip) |
+| Deutsch (DE) | [Download ZIP](https://github.com/LogeMods/LogeMods-State-of-Decay-2/releases/download/pak-2027-01-01/LogeMods_radio_PAK_0.3.5_de.zip) |
+| Français (FR) | [Download ZIP](https://github.com/LogeMods/LogeMods-State-of-Decay-2/releases/download/pak-2027-01-01/LogeMods_radio_PAK_0.3.5_fr.zip) |
+| Italiano (IT) | [Download ZIP](https://github.com/LogeMods/LogeMods-State-of-Decay-2/releases/download/pak-2027-01-01/LogeMods_radio_PAK_0.3.5_it.zip) |
+| Español (Latinoamérica) (ES-LATAM) | [Download ZIP](https://github.com/LogeMods/LogeMods-State-of-Decay-2/releases/download/pak-2027-01-01/LogeMods_radio_PAK_0.3.5_es_419.zip) |
+| Português (Brasil) (PT-BR) | [Download ZIP](https://github.com/LogeMods/LogeMods-State-of-Decay-2/releases/download/pak-2027-01-01/LogeMods_radio_PAK_0.3.5_pt_br.zip) |
+| Русский (RU) | [Download ZIP](https://github.com/LogeMods/LogeMods-State-of-Decay-2/releases/download/pak-2027-01-01/LogeMods_radio_PAK_0.3.5_ru.zip) |
+| 简体中文 (ZH-CN) | [Download ZIP](https://github.com/LogeMods/LogeMods-State-of-Decay-2/releases/download/pak-2027-01-01/LogeMods_radio_PAK_0.3.5_zh_cn.zip) |
+
+**Installation:** download the individual ZIP, no Nexus account required. Choose only one language. Alternatively use [Nexus Mods](https://www.nexusmods.com/stateofdecay2/mods/1954?tab=files). Extract the single PAK to `%LOCALAPPDATA%\StateOfDecay2\Saved\Paks`, or install the ZIP with Vortex. Back up saves first.
 
 **Deutsch:** ZIP direkt von GitHub oder Nexus laden. Die PAK in den Mod-Ordner entpacken; Vortex ist optional. Nur eine Sprache installieren.
 
